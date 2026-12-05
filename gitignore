@@ -1,0 +1,30 @@
+# Private authentication data
+/storage/auth.json
+/storage/auth.*.json
+
+# Private notes backups and exports
+/storage/*.bak
+/storage/*.backup
+/storage/*.log
+/storage/*.dump
+/storage/*.sql
+/storage/private/
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
